@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #111;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+  }
+  
+  button {
+    padding: 15px 40px;
+    font-size: 18px;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #ff7eb9, #ff65a3, #ff4e7a);
+    box-shadow: 0 4px 15px rgba(255, 0, 100, 0.4);
+    transition: transform 0.2s ease;
+    z-index: 10;
+    position: relative;
+  }
+  
+  button:hover {
+    transform: scale(1.05);
+  }
+  
+  canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
